@@ -1,7 +1,7 @@
 {
   "_note": "Auto-discovered models. Fields with null need human verification before merging into models.json. DO NOT merge entries with last_verified: 'UNVERIFIED'.",
-  "generated": "2026-11-27T11:54:20.108Z",
-  "count": 619,
+  "generated": "2026-11-30T13:10:18.807Z",
+  "count": 620,
   "models": [
     {
       "name": "Anthropic: Claude Fable 5",
@@ -18144,6 +18144,35 @@
       "updated": "2026-11",
       "last_verified": "UNVERIFIED",
       "_source": "openrouter",
+      "_needs_review": true
+    },
+    {
+      "name": "LFM2.5-24B-A2B-Uncensored-GGUF",
+      "provider": "AtomicChat",
+      "type": "local",
+      "tags": [
+        "writing"
+      ],
+      "desc": "⚠ Auto-discovered from HuggingFace (1,184,162 downloads). Description needed.",
+      "api_string": "huggingface: AtomicChat/LFM2.5-24B-A2B-Uncensored-GGUF",
+      "free_tier": true,
+      "openrouter_id": null,
+      "vram_gb": null,
+      "vram_note": null,
+      "moe": false,
+      "active_params_b": null,
+      "total_params_b": null,
+      "quants": null,
+      "gpu_tiers": null,
+      "arc_tested": null,
+      "context_k": null,
+      "reliable_context_k": null,
+      "tool_reliability": null,
+      "swe_bench": null,
+      "gpqa_diamond": null,
+      "updated": "2026-10",
+      "last_verified": "UNVERIFIED",
+      "_source": "huggingface",
       "_needs_review": true
     }
   ]
