@@ -1,7 +1,7 @@
 {
   "_note": "Auto-discovered models. Fields with null need human verification before merging into models.json. DO NOT merge entries with last_verified: 'UNVERIFIED'.",
-  "generated": "2026-12-03T01:50:25.428Z",
-  "count": 626,
+  "generated": "2026-12-04T03:59:56.748Z",
+  "count": 628,
   "models": [
     {
       "name": "Anthropic: Claude Fable 5",
@@ -18349,6 +18349,66 @@
       "updated": "2026-12",
       "last_verified": "UNVERIFIED",
       "_source": "openrouter",
+      "_needs_review": true
+    },
+    {
+      "name": "MiniMax: MiniMax M4",
+      "provider": "minimax",
+      "type": "cloud",
+      "tags": [
+        "reasoning",
+        "vision",
+        "speed"
+      ],
+      "desc": "MiniMax M4 is a flagship open-weight multimodal reasoning model from MiniMax, with 66B active / 2.74T total parameters. It is suited for demanding agentic workloads, including complex software enginee…",
+      "api_string": "minimax/minimax-m4",
+      "free_tier": false,
+      "openrouter_id": "minimax/minimax-m4",
+      "vram_gb": null,
+      "vram_note": null,
+      "moe": false,
+      "active_params_b": null,
+      "total_params_b": 66,
+      "quants": null,
+      "gpu_tiers": null,
+      "arc_tested": null,
+      "context_k": 1000,
+      "reliable_context_k": null,
+      "tool_reliability": null,
+      "swe_bench": null,
+      "gpqa_diamond": null,
+      "updated": "2026-12",
+      "last_verified": "UNVERIFIED",
+      "_source": "openrouter",
+      "_needs_review": true
+    },
+    {
+      "name": "ergo",
+      "provider": "Unknown",
+      "type": "local",
+      "tags": [
+        "writing"
+      ],
+      "desc": "⚠ Auto-discovered — description needed. Edit before merging.",
+      "api_string": "ollama pull ergo",
+      "free_tier": true,
+      "openrouter_id": null,
+      "vram_gb": null,
+      "vram_note": null,
+      "moe": false,
+      "active_params_b": null,
+      "total_params_b": null,
+      "quants": null,
+      "gpu_tiers": null,
+      "arc_tested": null,
+      "context_k": null,
+      "reliable_context_k": null,
+      "tool_reliability": null,
+      "swe_bench": null,
+      "gpqa_diamond": null,
+      "updated": "2026-12",
+      "last_verified": "UNVERIFIED",
+      "_source": "ollama",
       "_needs_review": true
     }
   ]
