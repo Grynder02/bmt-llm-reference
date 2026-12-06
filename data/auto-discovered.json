@@ -1,7 +1,7 @@
 {
   "_note": "Auto-discovered models. Fields with null need human verification before merging into models.json. DO NOT merge entries with last_verified: 'UNVERIFIED'.",
-  "generated": "2026-12-05T11:38:54.426Z",
-  "count": 634,
+  "generated": "2026-12-06T11:34:34.348Z",
+  "count": 635,
   "models": [
     {
       "name": "Anthropic: Claude Fable 5",
@@ -18585,6 +18585,35 @@
       "updated": "2026-12",
       "last_verified": "UNVERIFIED",
       "_source": "openrouter",
+      "_needs_review": true
+    },
+    {
+      "name": "Ternary-Bonsai-2.5-27B-GGUF",
+      "provider": "prism-ml",
+      "type": "local",
+      "tags": [
+        "writing"
+      ],
+      "desc": "⚠ Auto-discovered from HuggingFace (1,163,594 downloads). Description needed.",
+      "api_string": "huggingface: prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "free_tier": true,
+      "openrouter_id": null,
+      "vram_gb": null,
+      "vram_note": null,
+      "moe": false,
+      "active_params_b": null,
+      "total_params_b": null,
+      "quants": null,
+      "gpu_tiers": null,
+      "arc_tested": null,
+      "context_k": null,
+      "reliable_context_k": null,
+      "tool_reliability": null,
+      "swe_bench": null,
+      "gpqa_diamond": null,
+      "updated": "2026-11",
+      "last_verified": "UNVERIFIED",
+      "_source": "huggingface",
       "_needs_review": true
     }
   ]
