@@ -1,7 +1,7 @@
 {
   "_note": "Auto-discovered models. Fields with null need human verification before merging into models.json. DO NOT merge entries with last_verified: 'UNVERIFIED'.",
-  "generated": "2026-12-08T14:02:56.767Z",
-  "count": 636,
+  "generated": "2026-12-09T16:09:09.050Z",
+  "count": 638,
   "models": [
     {
       "name": "Anthropic: Claude Fable 5",
@@ -18643,6 +18643,65 @@
       "updated": "2026-11",
       "last_verified": "UNVERIFIED",
       "_source": "huggingface",
+      "_needs_review": true
+    },
+    {
+      "name": "Google: Nano Banana 3",
+      "provider": "Google",
+      "type": "cloud",
+      "tags": [
+        "vision",
+        "speed"
+      ],
+      "desc": "Nano Banana 3 (Gemini Nano Banana 3) is Google's image generation and editing model, succeeding Nano Banana 2.1. It accepts text and image inputs and returns images with optional text....",
+      "api_string": "google/gemini-nano-banana-3",
+      "free_tier": false,
+      "openrouter_id": "google/gemini-nano-banana-3",
+      "vram_gb": null,
+      "vram_note": null,
+      "moe": false,
+      "active_params_b": null,
+      "total_params_b": null,
+      "quants": null,
+      "gpu_tiers": null,
+      "arc_tested": null,
+      "context_k": 131,
+      "reliable_context_k": null,
+      "tool_reliability": null,
+      "swe_bench": null,
+      "gpqa_diamond": null,
+      "updated": "2026-12",
+      "last_verified": "UNVERIFIED",
+      "_source": "openrouter",
+      "_needs_review": true
+    },
+    {
+      "name": "Meta: Muse Ember 1.1 (free)",
+      "provider": "Meta",
+      "type": "cloud",
+      "tags": [
+        "writing"
+      ],
+      "desc": "Muse Ember 1.1 is a lightweight execution model from Meta and the successor to [Muse Ember](/meta/muse-ember). It is suited for high-volume coding and agent work, such as coding subtasks, document...",
+      "api_string": "meta/muse-ember-1.1:free",
+      "free_tier": true,
+      "openrouter_id": "meta/muse-ember-1.1:free",
+      "vram_gb": null,
+      "vram_note": null,
+      "moe": false,
+      "active_params_b": null,
+      "total_params_b": null,
+      "quants": null,
+      "gpu_tiers": null,
+      "arc_tested": null,
+      "context_k": 1049,
+      "reliable_context_k": null,
+      "tool_reliability": null,
+      "swe_bench": null,
+      "gpqa_diamond": null,
+      "updated": "2026-12",
+      "last_verified": "UNVERIFIED",
+      "_source": "openrouter",
       "_needs_review": true
     }
   ]
