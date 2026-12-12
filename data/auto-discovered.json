@@ -1,7 +1,7 @@
 {
   "_note": "Auto-discovered models. Fields with null need human verification before merging into models.json. DO NOT merge entries with last_verified: 'UNVERIFIED'.",
-  "generated": "2026-12-10T17:52:18.651Z",
-  "count": 639,
+  "generated": "2026-12-12T17:52:28.570Z",
+  "count": 640,
   "models": [
     {
       "name": "Anthropic: Claude Fable 5",
@@ -18731,6 +18731,35 @@
       "updated": "2026-12",
       "last_verified": "UNVERIFIED",
       "_source": "huggingface",
+      "_needs_review": true
+    },
+    {
+      "name": "OpenAI: GPT-6.3 Astra",
+      "provider": "OpenAI",
+      "type": "cloud",
+      "tags": [
+        "writing"
+      ],
+      "desc": "GPT-6.3 Astra is the flagship model in the GPT-6.3 series from OpenAI, built for the hardest work. It is suited for agentic coding, frontend and physical engineering, and professional work,...",
+      "api_string": "openai/gpt-6.3-astra",
+      "free_tier": false,
+      "openrouter_id": "openai/gpt-6.3-astra",
+      "vram_gb": null,
+      "vram_note": null,
+      "moe": false,
+      "active_params_b": null,
+      "total_params_b": null,
+      "quants": null,
+      "gpu_tiers": null,
+      "arc_tested": null,
+      "context_k": 1050,
+      "reliable_context_k": null,
+      "tool_reliability": null,
+      "swe_bench": null,
+      "gpqa_diamond": null,
+      "updated": "2026-12",
+      "last_verified": "UNVERIFIED",
+      "_source": "openrouter",
       "_needs_review": true
     }
   ]
