@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-16T14:03:26.348Z",
+  "date": "2026-12-18T09:17:37.056Z",
   "sources": {
     "openrouter": {
-      "found": 473,
-      "added": 1
+      "found": 472,
+      "added": 2
     },
     "ollama": {
-      "found": 84,
-      "added": 0
+      "found": 87,
+      "added": 1
     },
     "huggingface": {
       "found": 70,
-      "added": 1
+      "added": 0
     }
   },
-  "new_count": 2
+  "new_count": 3
 }
