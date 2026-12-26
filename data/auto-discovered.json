@@ -1,7 +1,7 @@
 {
   "_note": "Auto-discovered models. Fields with null need human verification before merging into models.json. DO NOT merge entries with last_verified: 'UNVERIFIED'.",
-  "generated": "2026-12-24T09:58:00.453Z",
-  "count": 660,
+  "generated": "2026-12-26T09:34:15.210Z",
+  "count": 661,
   "models": [
     {
       "name": "Anthropic: Claude Fable 5",
@@ -19353,6 +19353,37 @@
       "updated": "2026-12",
       "last_verified": "UNVERIFIED",
       "_source": "ollama",
+      "_needs_review": true
+    },
+    {
+      "name": "MoonshotAI: Kimi K3.2 Flash",
+      "provider": "Moonshot",
+      "type": "cloud",
+      "tags": [
+        "reasoning",
+        "vision",
+        "speed"
+      ],
+      "desc": "Kimi K3.2 Flash is a fast, cost-efficient multimodal reasoning model from Moonshot AI, and the first Flash tier in the Kimi family. It is suited for high-volume and latency-sensitive work...",
+      "api_string": "moonshotai/kimi-k3.2-flash",
+      "free_tier": false,
+      "openrouter_id": "moonshotai/kimi-k3.2-flash",
+      "vram_gb": null,
+      "vram_note": null,
+      "moe": false,
+      "active_params_b": null,
+      "total_params_b": null,
+      "quants": null,
+      "gpu_tiers": null,
+      "arc_tested": null,
+      "context_k": 1049,
+      "reliable_context_k": null,
+      "tool_reliability": null,
+      "swe_bench": null,
+      "gpqa_diamond": null,
+      "updated": "2026-12",
+      "last_verified": "UNVERIFIED",
+      "_source": "openrouter",
       "_needs_review": true
     }
   ]
