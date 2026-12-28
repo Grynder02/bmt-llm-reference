@@ -1,7 +1,7 @@
 {
   "_note": "Auto-discovered models. Fields with null need human verification before merging into models.json. DO NOT merge entries with last_verified: 'UNVERIFIED'.",
-  "generated": "2026-12-26T09:34:15.210Z",
-  "count": 661,
+  "generated": "2026-12-28T10:59:36.483Z",
+  "count": 663,
   "models": [
     {
       "name": "Anthropic: Claude Fable 5",
@@ -19384,6 +19384,64 @@
       "updated": "2026-12",
       "last_verified": "UNVERIFIED",
       "_source": "openrouter",
+      "_needs_review": true
+    },
+    {
+      "name": "Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF",
+      "provider": "Qwen (Alibaba)",
+      "type": "local",
+      "tags": [
+        "speed"
+      ],
+      "desc": "⚠ Auto-discovered from HuggingFace (1,370,681 downloads). Description needed.",
+      "api_string": "huggingface: SC117/Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF",
+      "free_tier": true,
+      "openrouter_id": null,
+      "vram_gb": null,
+      "vram_note": null,
+      "moe": false,
+      "active_params_b": null,
+      "total_params_b": null,
+      "quants": null,
+      "gpu_tiers": null,
+      "arc_tested": null,
+      "context_k": null,
+      "reliable_context_k": null,
+      "tool_reliability": null,
+      "swe_bench": null,
+      "gpqa_diamond": null,
+      "updated": "2026-12",
+      "last_verified": "UNVERIFIED",
+      "_source": "huggingface",
+      "_needs_review": true
+    },
+    {
+      "name": "embeddinggemma-300m-ONNX",
+      "provider": "Google",
+      "type": "local",
+      "tags": [
+        "embedding"
+      ],
+      "desc": "⚠ Auto-discovered from HuggingFace (1,303,235 downloads). Description needed.",
+      "api_string": "huggingface: onnx-community/embeddinggemma-300m-ONNX",
+      "free_tier": true,
+      "openrouter_id": null,
+      "vram_gb": null,
+      "vram_note": null,
+      "moe": false,
+      "active_params_b": null,
+      "total_params_b": null,
+      "quants": null,
+      "gpu_tiers": null,
+      "arc_tested": null,
+      "context_k": null,
+      "reliable_context_k": null,
+      "tool_reliability": null,
+      "swe_bench": null,
+      "gpqa_diamond": null,
+      "updated": "2025-09",
+      "last_verified": "UNVERIFIED",
+      "_source": "huggingface",
       "_needs_review": true
     }
   ]
