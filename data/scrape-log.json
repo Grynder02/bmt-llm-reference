@@ -1,9 +1,9 @@
 {
-  "date": "2027-01-01T10:49:21.242Z",
+  "date": "2027-01-02T10:01:03.869Z",
   "sources": {
     "openrouter": {
-      "found": 489,
-      "added": 0
+      "found": 491,
+      "added": 1
     },
     "ollama": {
       "found": 93,
@@ -14,5 +14,5 @@
       "added": 1
     }
   },
-  "new_count": 1
+  "new_count": 2
 }
